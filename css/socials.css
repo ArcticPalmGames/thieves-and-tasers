@@ -47,10 +47,15 @@ body.socials {
 .wishlist-cta .link__icon { flex-basis: 1.25rem; height: 1.25rem; }
 .links li:nth-child(even) .pill-frame { transform: scaleX(-1); }
 
-.link--discord   { --pill-fill: #5865f2; }
-.link--youtube   { --pill-fill: var(--red); }
-.link--tiktok    { --pill-fill: var(--green); color: var(--purple); }
-.link--instagram { --pill-fill: #4b3496; }
+/* Each button gets a darker shade of its own colour as the 3D bottom edge,
+   like the orange wishlist button. The default edge is near-black purple, which
+   disappears into the background and makes these read as flat labels. */
+.link--discord   { --pill-fill: #5865f2;      --pill-edge: #2c3392; }
+.link--youtube   { --pill-fill: var(--red);   --pill-edge: #7a1c2f; }
+.link--tiktok    { --pill-fill: var(--green); --pill-edge: #3a8a1f; color: var(--purple); }
+/* Instagram magenta: the old dark purple sat too close to the page background,
+   so neither the button nor its edge stood out. */
+.link--instagram { --pill-fill: #c13584;      --pill-edge: #741d4e; }
 
 .link[aria-disabled="true"] { opacity: 0.45; pointer-events: none; }
 
